@@ -1,0 +1,54 @@
+{
+  "NAV": {
+    "ABOUT": "About",
+    "CONTACT": "Contact",
+    "HOME": "Home",
+    "PROJECTS": "Projects",
+    "WORK": "Experience"
+  },
+  "BUTTONS": {
+    "CALL": "Schedule a Call",
+    "CV": "Download CV",
+    "GET_IN_TOUCH": "Get in touch",
+    "MESSAGE": "Message Me"
+  },
+  "INPUT": {
+    "SEARCH": {
+      "PLACEHOLDER": "Search..."
+    }
+  },
+  "ABOUT": {
+    "TITLE": "A Little About Me",
+    "DESCRIPTION": "I'm a developer with a passion for creating meaningful digital experiences. I believe in the power of technology to make a positive impact, and I strive to build applications that are both functional and user-friendly.\nWhen I'm not coding, I enjoy traveling and exploring new places, volunteering, spending quality time with family and friends, and continuously learning to improve my skills. I'm always open to new opportunities and challenges that allow me to grow and contribute to meaningful projects.\nFeel free to browse my portfolio to see more of my work, and don't hesitate to reach out if you'd like to connect or collaborate!"
+  },
+  "HEADER": {
+    "WELCOME": "Welcome",
+    "SUBTITLE": "I build user-driven web apps that people actually enjoy using."
+  },
+  "LANGUAGE": {
+    "EN": "English",
+    "EN_SHORT": "EN",
+    "DE": "German",
+    "DE_SHORT": "DE"
+  },
+  "EXPERIENCE": {
+    "TITLE": "Professional Experience"
+  },
+  "CONTACT": {
+    "TITLE": "Let's work together!",
+    "SUBTITLE": "I'm always excited to meet new people, collaborate on interesting projects, or just chat about ideas. Whether you have a question, a project in mind, or just want to say hi, feel free to reach out!\nYou can drop me a message here, or find me on <1>LinkedIn</1> and <2>GitHub</2> - I'd love to hear from you."
+  },
+  "MAINTENANCE": {
+    "TITLE": "Under Construction",
+    "SUBTITLE": "Come back soon to see a brand new portfolio! In the meantime, feel free to schedule a call or send me a message."
+  },
+  "PROJECTS": {
+    "TITLE": "Browse My Favorite Projects"
+  },
+  "TESTIMONIALS": {
+    "TITLE": "What Co-Workers Say About Me"
+  },
+  "FOOTER": {
+    "DESIGN": "Illustrations & Website Design by"
+  }
+}

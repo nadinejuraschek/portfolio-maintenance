@@ -1,5 +1,14 @@
+import { ReactNode } from 'react';
+
 export interface TextProps {
   className?: string;
-  children: JSX.Element[] | JSX.Element | string;
-  centered?: boolean;
+  children?: ReactNode;
+  color?: string;
+  html?: string | ReactNode;
+  size?: FontSizeType;
+  weight?: FontWeightType;
 }
+
+export type FontSizeType = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
+
+export type FontWeightType = 'regular' | 'medium' | 'bold';

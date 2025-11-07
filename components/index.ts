@@ -1,4 +1,4 @@
-export * from './CookieConsent';
+export * from './Button';
+export * from './Logo';
 export * from './Social';
 export * from './Text';
-export * from './Title';

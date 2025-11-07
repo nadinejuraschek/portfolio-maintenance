@@ -4,10 +4,30 @@ import { TextProps } from './types';
 export const Text = ({
   className = '',
   children,
-  centered = false,
-}: TextProps): JSX.Element => {
+  color,
+  html = '',
+  size = 'xs',
+  weight = 'regular',
+}: TextProps) => {
+  if (html) {
+    return (
+      <StyledText
+        className={className}
+        color={color}
+        dangerouslySetInnerHTML={{ __html: html }}
+        size={size}
+        weight={weight}
+      />
+    );
+  }
+
   return (
-    <StyledText className={className} centered={centered}>
+    <StyledText
+      className={className}
+      color={color}
+      size={size}
+      weight={weight}
+    >
       {children}
     </StyledText>
   );

@@ -2,6 +2,7 @@ import { SocialLink } from "data";
 
 export const socials: SocialLink[] = [
   {
+    // mailto:{email address}?subject={subject}&cc={cc addresses}&body={body}
     link: 'mailto:nadinejwebdev@gmail.com',
     type: 'mail',
   },
@@ -10,15 +11,11 @@ export const socials: SocialLink[] = [
     type: 'github',
   },
   {
-    link: 'https://www.linkedin.com/in/nadinepesso',
+    link: 'https://www.linkedin.com/in/nadinepesso/',
     type: 'linkedin',
   },
   {
-    link: 'https://www.xing.com/profile/Nadine_Pesso/cv',
-    type: 'xing',
-  },
-  {
-    link: 'https://calendly.com/nadinepesso/15min',
+    link: 'https://calendly.com/nadinepesso/30min',
     type: 'calendly',
   }
 ];

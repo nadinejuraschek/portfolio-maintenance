@@ -1,19 +1,20 @@
-import { Social } from 'components';
+import { Container, Copyright, Socials } from './styles';
 import { SocialLink, socials } from 'data';
-import { Container, Divider, Socials } from './styles';
+import { Social } from 'components';
+import { useTranslation } from 'next-i18next';
 
-export const Footer = (): JSX.Element => {
+export const Footer = () => {
+  const { t } = useTranslation('common');
   const currentYear = new Date().getFullYear();
 
   return (
     <Container>
       <Socials>
-        {socials.map((item: SocialLink, index: number): JSX.Element => {
+        {socials.map((item: SocialLink, index: number) => {
           const { link, type } = item;
           return (
             <Social
-              color='var(--neutral_01)'
-              hoverColor='var(--tertiary)'
+              color='--text_light'
               key={index}
               link={link}
               type={type}
@@ -21,7 +22,7 @@ export const Footer = (): JSX.Element => {
           );
         })}
       </Socials>
-      <Divider />© {currentYear} Nadine Pesso
+      <Copyright>© {currentYear} Nadine Pesso</Copyright>
     </Container>
   );
 };

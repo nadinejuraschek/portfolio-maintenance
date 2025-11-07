@@ -1,20 +1,16 @@
-import { IconLink } from './styles';
-import { SocialProps } from './types';
-
 import GithubIcon from 'assets/icons/github.svg';
+import { IconLink } from './styles';
 import LinkedInIcon from 'assets/icons/linkedin.svg';
 import MailIcon from 'assets/icons/mail.svg';
 import PhoneIcon from 'assets/icons/phone.svg';
-import XingIcon from 'assets/icons/xing.svg';
+import { SocialProps } from './types';
 
 export const Social = ({
-  animated = false,
   className = '',
-  color = 'var(--secondary)',
-  hoverColor = 'var(--neutral_01)',
+  color = 'var(--secondary_500)',
   link,
   type = 'github',
-}: SocialProps): JSX.Element => {
+}: SocialProps) => {
   const renderIcon = () => {
     switch (type) {
       case 'calendly':
@@ -25,8 +21,6 @@ export const Social = ({
         return <GithubIcon />;
       case 'mail':
         return <MailIcon />;
-      case 'xing':
-        return <XingIcon />;
       default:
         return <GithubIcon />;
     }
@@ -34,11 +28,9 @@ export const Social = ({
 
   return (
     <IconLink
-      animated={animated}
       aria-label={type}
       className={className}
       color={color}
-      hoverColor={hoverColor}
       href={link}
       target='_blank'
     >

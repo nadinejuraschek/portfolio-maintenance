@@ -1,0 +1,51 @@
+{
+  "NAV": {
+    "ABOUT": "Über mich",
+    "CONTACT": "Kontakt",
+    "HOME": "Home",
+    "PROJECTS": "Projekte",
+    "WORK": "Berufserfahrung"
+  },
+  "BUTTONS": {
+    "CALL": "Termin vereinbaren",
+    "CV": "Lebenslauf",
+    "GET_IN_TOUCH": "Kontaktiere mich",
+    "MESSAGE": "Nachricht hinterlassen"
+  },
+  "INPUT": {
+    "SEARCH": {
+      "PLACEHOLDER": "Suche..."
+    }
+  },
+  "ABOUT": {
+    "TITLE": "Über mich",
+    "DESCRIPTION": "Ich bin Entwicklerin mit großer Begeisterung dafür, digitale Erlebnisse zu gestalten, die wirklich einen Unterschied machen. Für mich hat Technologie das Potenzial, etwas Positives zu bewirken, und deshalb entwickle ich Anwendungen, die sowohl praktisch als auch einfach zu bedienen sind.\nNeben dem Programmieren reise ich gern, entdecke neue Orte, engagiere mich ehrenamtlich, genieße die Zeit mit Familie und Freunden und bilde mich ständig weiter, um meine Fähigkeiten zu verbessern.\nIch bin stets offen für neue Herausforderungen und Möglichkeiten, die mir helfen, mich weiterzuentwickeln und an sinnvollen Projekten mitzuwirken.\nSchau dich gerne in meinem Portfolio um, um mehr von meinen Arbeiten zu sehen, und melde dich jederzeit, wenn du dich vernetzen oder zusammenarbeiten möchtest!"
+  },
+  "HEADER": {
+    "WELCOME": "Willkommen",
+    "SUBTITLE": "Ich baue digitale Erlebnisse, die Nutzer in den Mittelpunkt stellen."
+  },
+  "LANGUAGE": {
+    "EN": "Englisch",
+    "EN_SHORT": "EN",
+    "DE": "Deutsch",
+    "DE_SHORT": "DE"
+  },
+  "EXPERIENCE": {
+    "TITLE": "Berufserfahrung"
+  },
+  "CONTACT": {
+    "TITLE": "Lust zusammen zu arbeiten?",
+    "SUBTITLE": "Ich freue mich immer darauf, neue Kontakte zu knüpfen, spannende Projekte zu besprechen oder einfach über Ideen zu quatschen. Wenn du Fragen hast, gemeinsam an etwas arbeiten möchtest oder einfach nur \"Hallo\" sagen willst, melde dich gern bei mir über dieses Kontaktformular oder <1>LinkedIn</1> und <2>GitHub</2>."
+  },
+  "MAINTENANCE": {
+    "TITLE": "Under Construction",
+    "SUBTITLE": "Come back soon to see a brand new portfolio! In the meantime, feel free to schedule a call or send me a message."
+  },
+  "PROJECTS": {
+    "TITLE": "Persönliche Projekte"
+  },
+  "TESTIMONIALS": {
+    "TITLE": "Referenzen"
+  }
+}

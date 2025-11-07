@@ -1,4 +1,6 @@
+import { ReactNode } from "react";
+
 export interface HeadProps {
-  children?: JSX.Element;
+  children?: ReactNode;
   title: string;
 }

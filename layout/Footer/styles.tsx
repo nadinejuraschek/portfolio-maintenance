@@ -1,25 +1,45 @@
-import styled from 'styled-components';
+import { styled } from 'next-yak';
+import { Text } from 'components';
 
 export const Container = styled.footer`
-  background-color: var(--secondary);
-  color: var(--neutral_01);
-  font-size: 1.2rem;
-  padding: 20rem var(--section-padding-side) 11rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
 
-  @media (min-width: 700px) {
-    padding: 19rem var(--section-padding-side) var(--section-padding-side);
+  background-color: #16110E;
+  color: var(--text_light);
+  font-size: 1.4rem;
+  padding: 1.6rem var(--layout-padding-side);
+
+  p {
+    color: inherit;
+  }
+
+  @media (min-width: 767px) {
+    flex-direction: row;
+    gap: 1.6rem;
+
+    justify-content: space-between;
+
+    padding: var(--layout-padding-side);
   }
 `;
 
-export const Divider = styled.hr`
-  background-color: var(--neutral_01);
-  border: none;
-  height: 1px;
-  margin: 2rem 0 1rem;
+export const Socials = styled.div`
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+
+  @media (min-width: 767px) {
+    gap: 0.8rem;
+  }
 `;
 
-export const Socials = styled.div`
-  a:not(:last-child) {
-    margin-right: 3rem;
+export const Copyright = styled(Text)`
+  @media (min-width: 767px) {
+    text-align: right;
   }
 `;

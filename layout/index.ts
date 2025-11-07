@@ -1,2 +1,3 @@
+export * from './BasicLayout';
 export * from './Footer';
-export * from './FullPageLayout';
+export * from './Navbar';
