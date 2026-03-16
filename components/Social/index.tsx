@@ -13,14 +13,14 @@ export const Social = ({
 }: SocialProps) => {
   const renderIcon = () => {
     switch (type) {
-      case 'calendly':
-        return <PhoneIcon />;
       case 'linkedin':
         return <LinkedInIcon />;
       case 'github':
         return <GithubIcon />;
       case 'mail':
         return <MailIcon />;
+      case 'virtualChat':
+        return <PhoneIcon />;
       default:
         return <GithubIcon />;
     }

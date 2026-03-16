@@ -15,7 +15,7 @@ export const socials: SocialLink[] = [
     type: 'linkedin',
   },
   {
-    link: 'https://calendly.com/nadinepesso/30min',
-    type: 'calendly',
+    link: 'https://tidycal.com/nadinepesso/virtual-chat',
+    type: 'virtualChat',
   }
 ];

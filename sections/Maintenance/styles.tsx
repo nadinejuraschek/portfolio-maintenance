@@ -17,7 +17,7 @@ export const Layout = styled.div`
   padding: var(--layout-padding-side);
 
   height: calc(100vh - 17rem);
-  width: 100vw;
+  width: 100%;
 
   @media (min-width: 767px) {
     height: calc(100vh - 19.2rem);
